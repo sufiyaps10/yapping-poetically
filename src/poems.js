@@ -1,6 +1,7 @@
 // src/poems.js
 // Poem metadata: id must be unique; file path must match public/poems/... exactly
 export const english = [
+  { id: "Lost", title: "Lost", file: "/poems/english/Lost.txt", theme: "sad",latest:true},
   { id: "a-way", title: "A Way", file: "/poems/english/A Way.txt" },
   { id: "affection", title: "Affection", file: "/poems/english/Affection.txt", theme: "romantic" },
   { id: "her", title: "Her", file: "/poems/english/Her.txt", theme: "romantic" }, // renamed from Affection pt2
@@ -14,7 +15,10 @@ export const english = [
 ];
 
 export const urdu = [
-  { id: "11th-february", title: "11th February", file: "/poems/urdu/11th February.txt", theme: "chill", latest: true },
+  { id: "kaash-ya-khair", title: "Kaash ya Khair", file: "/poems/urdu/Kaash ya Khair.txt", theme: "chill",latest:true},
+  { id: "tu-na-aana", title: "Tu Na Aana", file: "/poems/urdu/Tu Na Aana.txt", theme: "sad",latest:true},
+  { id: "tu-aajana", title: "Tu Aajana", file: "/poems/urdu/Tu Aajana.txt", theme: "romantic",latest:true},
+  { id: "11th-february", title: "11th February", file: "/poems/urdu/11th February.txt", theme: "chill"},
   { id: "aakhir-kyun", title: "Aakhir Kyun", file: "/poems/urdu/Aakhir Kyun.txt", theme: "sad" },
   { id: "chaand-si", title: "Chaand si haseen", file: "/poems/urdu/Chaand si haseen.txt", theme: "romantic" },
   { id: "intezaar", title: "Intezaar", file: "/poems/urdu/Intezaar.txt", theme: "chill" },
